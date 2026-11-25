@@ -1,0 +1,15 @@
+order_id,order_date,customer,email,product,category,quantity,price,status
+1001,2026-01-05,Maria Lopez,maria@example.com,Website Template,Templates,1,$49.00,Completed
+1002,2026-01-07,  carlos ruiz ,CARLOS@EXAMPLE.COM,Logo Design,design,1,"$1,200.00",completed
+1003,2026-01-07,Ana Torres,ana@example.com,Hosting Plan,Hosting,12,$9.99,Completed
+1003,2026-01-07,Ana Torres,ana@example.com,Hosting Plan,Hosting,12,$9.99,Completed
+1004,2026-01-12,Valley Dental,,SEO Audit,Marketing,1,$300.00,Pending
+1005,2026-01-20,Lopez Landscaping,info@lopez.example,Website Template,Templates,2,$49.00,Completed
+1006,2026-02-02,Calexico Coffee,orders@calexico.example,Website Template,templates,2,$49.00,Completed
+1007,2026-02-10,Bright Bakery,hello@brightbakery.example,Logo Design,Design,1,"$1,200.00",Refunded
+1008,2026-02-14,Lopez Landscaping,info@lopez.example,Hosting Plan,Hosting,,$9.99,Completed
+1009,2026-02-20,Maria Lopez,maria@example.com,SEO Audit,Marketing,1,$300.00,Completed
+1010,2026-03-03,Test User,test@example.com,Website Template,Templates,1,"$49,000.00",Completed
+1011,2026-03-08,Valley Dental,frontdesk@valleydental.example,Hosting Plan,HOSTING,6,$9.99,Completed
+1012,2026-03-15,Calexico Coffee,orders@calexico.example,SEO Audit,Marketing,1,$300.00, completed
+1013,2026-03-22,Bright Bakery,hello@brightbakery.example,Website Template,Templates,3,$49.00,Completed

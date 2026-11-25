@@ -1,0 +1,9 @@
+customer_id,first_name,last_name,email,city,state,signup_date
+1,Maria,Lopez,maria.lopez@example.com,"El Centro",CA,2025-01-15
+2,James,Carter,james.carter@example.com,"San Diego",CA,2025-02-03
+3,Sofia,Nguyen,sofia.nguyen@example.com,Phoenix,AZ,2025-02-20
+4,Daniel,Brooks,,Yuma,AZ,2025-03-08
+5,Ana,Martinez,ana.martinez@example.com,"El Centro",CA,2025-04-12
+6,Kevin,Patel,kevin.patel@example.com,"Las Vegas",NV,2025-05-30
+7,Laura,Chen,laura.chen@example.com,,NV,2025-06-18
+8,Omar,Haddad,omar.haddad@example.com,"San Diego",CA,2025-07-04

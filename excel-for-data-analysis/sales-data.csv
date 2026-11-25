@@ -1,0 +1,31 @@
+Order ID,Date,Region,Salesperson,Product,Units,Unit Price
+1001,2026-01-03,South,James Carter,Keyboard,8,45
+1002,2026-01-05,North,Maria Lopez,Laptop,3,900
+1003,2026-01-07,South,James Carter,Office Chair,2,180
+1004,2026-01-09,West,Daniel Brooks,Mouse,3,25
+1005,2026-01-12,West,Daniel Brooks,Laptop,1,900
+1006,2026-01-14,North,Maria Lopez,Monitor,11,250
+1007,2026-01-18,South,James Carter,Laptop,1,900
+1008,2026-01-21,West,Daniel Brooks,Keyboard,4,45
+1009,2026-01-23,East,Sofia Nguyen,Office Chair,10,180
+1010,2026-01-26,South,James Carter,Laptop,3,900
+1011,2026-01-28,North,Maria Lopez,Office Chair,11,180
+1012,2026-01-30,South,James Carter,Office Chair,9,180
+1013,2026-02-03,West,Daniel Brooks,Keyboard,11,45
+1014,2026-02-07,East,Sofia Nguyen,Keyboard,5,45
+1015,2026-02-10,South,James Carter,Desk,1,320
+1016,2026-02-13,West,Daniel Brooks,Office Chair,7,180
+1017,2026-02-17,North,Maria Lopez,Keyboard,3,45
+1018,2026-02-21,East,Sofia Nguyen,Monitor,4,250
+1019,2026-02-25,North,Maria Lopez,Mouse,12,25
+1020,2026-02-27,East,Sofia Nguyen,Office Chair,7,180
+1021,2026-03-02,West,Daniel Brooks,Office Chair,11,180
+1022,2026-03-06,North,Maria Lopez,Laptop,3,900
+1023,2026-03-10,North,Maria Lopez,Desk,1,320
+1024,2026-03-13,West,Daniel Brooks,Desk,3,320
+1025,2026-03-17,East,Sofia Nguyen,Desk,1,320
+1026,2026-03-21,South,James Carter,Keyboard,11,45
+1027,2026-03-23,North,Maria Lopez,Mouse,5,25
+1028,2026-03-26,South,James Carter,Monitor,8,250
+1029,2026-03-30,North,Maria Lopez,Mouse,4,25
+1030,2026-03-31,East,Sofia Nguyen,Mouse,4,25
