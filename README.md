@@ -16,6 +16,7 @@ Each folder holds the data for one post or series on [victorhugosolis.com](https
 - [learn-sql/](./learn-sql) — the small "shop" database (customers, products, orders) used in the Learn SQL course, as a SQL script, CSV files, and a SQLite database
 - [sql-interview-questions/](./sql-interview-questions) — sample SQL interview questions and related data for practice and demonstrations
 - [excel-for-data-analysis/](./excel-for-data-analysis) — sales and product CSV files for the Excel for Data Analysis series
+- [power-query-excel/](./power-query-excel) — messy monthly sales files, products, and targets for the Power Query in Excel guide
 - [forecasting/](./forecasting) — three years of monthly sales for the forecasting guide
 - [python-pandas-cleaning/](./python-pandas-cleaning) — a messy orders export and a customers file for the Pandas data cleaning guide
 - [data-engineering/](./data-engineering) — small orders files for the SQL and Python, ETL vs. ELT, and data pipeline examples
