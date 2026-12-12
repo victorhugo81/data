@@ -1,0 +1,8 @@
+student_id,first_name,last_name,grade,school_id,email,birthdate,home_language,iep,status
+100001,Sofía,Martínez,3,101,sofia.martinez@students.example.org,2017-04-12,Spanish,N,active
+100002,Liam,Johnson,3,101,liam.johnson@students.example.org,2017-09-03,English,N,active
+100003,Emma,Garcia,3,101,emma.garcia@students.example.org,2017-01-22,English,Y,withdrawn
+100004,Noah,Smith,4,101,noah.smith@students.example.org,2016-06-30,English,N,active
+100005,Ava,Hernández,4,101,ava.hernandez@students.example.org,2016-11-08,Spanish,N,active
+100006,Mateo,López,4,101,mateo.lopez@students.example.org,2016-02-14,Spanish,Y,active
+100016,Valentina,Cruz,4,101,valentina.cruz@students.example.org,2016-08-21,Spanish,N,active

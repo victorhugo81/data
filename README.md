@@ -21,6 +21,8 @@ Each folder holds the data for one post or series on [victorhugosolis.com](https
 - [data-engineering/](./data-engineering) — small orders files for the SQL and Python, ETL vs. ELT, and data pipeline examples
 - [postgresql-for-beginners/](./postgresql-for-beginners) — the bookstore database from the PostgreSQL beginner's guide
 - [sqlite/](./sqlite) — the library database from the SQLite beginner's guide
+- [powershell-json-csv/](./powershell-json-csv) — a computer inventory CSV and a settings JSON file for the PowerShell JSON and CSV guide
+- [k12-roster-sync/](./k12-roster-sync) — sample SIS exports (students, teachers, sections, enrollments) and the Python script from the K-12 roster sync guide
 
 ## Notes
 

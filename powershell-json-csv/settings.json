@@ -1,0 +1,12 @@
+{
+  "appName": "Inventory Sync",
+  "version": "1.4.0",
+  "logging": {
+    "level": "Info",
+    "path": "C:\\Logs\\inventory.log"
+  },
+  "servers": [
+    { "name": "web01", "port": 443, "enabled": true },
+    { "name": "web02", "port": 443, "enabled": false }
+  ]
+}

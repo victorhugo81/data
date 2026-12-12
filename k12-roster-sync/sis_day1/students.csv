@@ -1,0 +1,17 @@
+student_id,first_name,last_name,grade,school_id,email,birthdate,home_language,iep,status
+100001,Sofía,Martínez,3,101,sofia.martinez@students.example.org,2017-04-12,Spanish,N,active
+100002,Liam,Johnson,3,101,liam.johnson@students.example.org,2017-09-03,English,N,active
+100003,Emma,Garcia,3,101,emma.garcia@students.example.org,2017-01-22,English,Y,active
+100004,Noah,Smith,4,101,noah.smith@students.example.org,2016-06-30,English,N,active
+100005,Ava,Hernández,4,101,ava.hernandez@students.example.org,2016-11-08,Spanish,N,active
+100006,Mateo,López,4,101,mateo.lopez@students.example.org,2016-02-14,Spanish,Y,active
+100007,Olivia,Brown,6,201,olivia.brown@students.example.org,2014-05-19,English,N,active
+100008,Ethan,Davis,6,201,ethan.davis@students.example.org,2014-08-27,English,N,active
+100009,Isabella,Wilson,7,201,isabella.wilson@students.example.org,2013-03-15,English,N,active
+100010,Lucas,Moore,7,201,lucas.moore@students.example.org,2013-12-01,English,N,active
+100011,Mia,Taylor,7,201,mia.taylor@students.example.org,2013-07-09,English,Y,active
+100012,Daniel,Reyes,6,201,daniel.reyes@students.example.org,2014-10-04,Spanish,N,withdrawn
+100013,Chloe,,6,201,chloe.adams@students.example.org,2014-01-25,English,N,active
+100004,Noah,Smith,4,101,noah.smith@students.example.org,2016-06-30,English,N,active
+100014,Jacob,Young,13,201,jacob.young@students.example.org,2014-09-12,English,N,active
+100015,Emily,White,7,201,emily.white@gmail.com,2013-04-30,English,N,active

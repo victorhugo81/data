@@ -1,0 +1,8 @@
+Name,Department,OS,RamGB,LastSeen
+PC-ACCT-01,Finance,Windows 11,16,2026-11-20
+PC-ACCT-02,Finance,Windows 10,8,2026-09-02
+PC-IT-01,IT,Windows 11,32,2026-11-27
+PC-IT-02,IT,Windows 11,16,2026-11-26
+PC-SALES-01,Sales,Windows 10,8,2026-10-15
+PC-SALES-02,Sales,Windows 11,16,2026-11-25
+PC-SALES-03,Sales,Windows 10,4,2026-06-30

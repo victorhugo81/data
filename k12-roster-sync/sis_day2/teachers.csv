@@ -1,0 +1,6 @@
+teacher_id,first_name,last_name,school_id,email
+T01,Ana,Rivera,101,ana.rivera@district.example.org
+T02,James,Carter,101,james.carter@district.example.org
+T03,María,López,201,maria.lopez@district.example.org
+T04,David,Kim,201,david.kim@district.example.org
+T05,Sarah,Nguyen,201,sarah.nguyen@district.example.org

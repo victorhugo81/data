@@ -1,0 +1,6 @@
+section_id,school_id,course_name,subject,teacher_id
+S101,101,Grade 3 Reading,ELA,T01
+S102,101,Grade 4 Reading,ELA,T02
+S201,201,Math 6,Math,T03
+S202,201,Math 7,Math,T04
+S203,201,Science 7,Science,T05
