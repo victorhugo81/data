@@ -1,0 +1,10 @@
+Order ID,Date,Region,Salesperson,Product,Units,Unit Price,Notes
+1013,2026-02-03,West,Daniel Brooks,Keyboard,11,45,
+1014,2026-02-07, East,Sofia Nguyen,Keyboard,5,45,
+1015,2026-02-10,South,James Carter,Desk,1,320,
+1016,2026-02-13,West,Daniel Brooks,Office Chair,7,180,
+1016,2026-02-13,West,Daniel Brooks,Office Chair,7,180,
+1017,2026-02-17,North,Maria Lopez,Keyboard,3,45,
+1018,2026-02-21,East,Sofia Nguyen,Monitor,4,250,
+1019,2026-02-25,North,Maria Lopez,mouse,12,25,
+1020,2026-02-27,East,Sofia Nguyen,Office Chair,7,180,
